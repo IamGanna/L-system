@@ -5,6 +5,14 @@
 
 A fullscreen C++ and OpenGL program that grows a cherry blossom (sakura) tree on screen. The tree starts as one trunk and keeps splitting into branches over time, using an L-system. Pink blossoms appear on the newer branches.
 
+## Screenshot
+
+To show a screenshot here, run the program, wait for the tree to finish growing, press Win+Shift+S to capture the screen, save the image as `screenshot.png` in this folder, and add this line under this heading:
+
+```
+![Sakura tree](screenshot.png)
+```
+
 ## Controls
 
 | Input | Action |
