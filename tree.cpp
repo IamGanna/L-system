@@ -1,6 +1,6 @@
 // ============================================================
 // Sakura Tree (2D dL-System)
-// Build (from lab5_plant folder):
+// Build (from the tree folder):
 //   g++ tree.cpp src/glad.c -Iinclude -Llib-mingw-w64 -lglfw3 -lopengl32 -lgdi32 -o tree.exe
 //   .\tree.exe
 // ============================================================
